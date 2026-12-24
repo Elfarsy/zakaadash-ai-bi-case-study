@@ -95,12 +95,4 @@ Test with messy files from the first week. Clean sample data makes every analyti
 
 More detail: [user stories](artifacts/user-stories.md)
 
----
-
-<div dir="rtl">
-
-**الملخص:** ناس كتير عندها داتا ولسه بتقرر بالإحساس. فكرة ذكاء داش إن أي حد يرفع ملفه ويسأل بالعربي وياخد إجابة يقدر يراجعها، من غير ما يكتب كود.
-
-</div>
-
 **Abdelrahman Elfarsy** · [GitHub](https://github.com/Elfarsy) · [LinkedIn](https://www.linkedin.com/in/elfarsyy/)
