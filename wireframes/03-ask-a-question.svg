@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="720" rx="0" fill="#fff" stroke="none" stroke-width="1.2"/>
+<rect x="20" y="20" width="860" height="680" rx="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="20" y="20" width="860" height="44" rx="6" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+<text x="40" y="48" font-size="17" fill="#333" text-anchor="start" font-weight="700">AI BI Platform</text>
+<text x="860" y="48" font-size="11" fill="#777" text-anchor="end">LOW-FI WIREFRAME / DUMMY DATA</text>
+<rect x="20" y="64" width="160" height="636" rx="0" fill="#f3f3f3" stroke="#333" stroke-width="1"/>
+<text x="44" y="105" font-size="13" fill="#333" text-anchor="start">Data</text>
+<text x="44" y="149" font-size="13" fill="#333" text-anchor="start">Prepare</text>
+<rect x="30" y="172" width="140" height="32" rx="4" fill="#bbb" stroke="#333" stroke-width="1.2"/>
+<text x="44" y="193" font-size="13" fill="#333" text-anchor="start" font-weight="700">Ask</text>
+<text x="44" y="237" font-size="13" fill="#333" text-anchor="start">Dashboards</text>
+<text x="44" y="281" font-size="13" fill="#333" text-anchor="start">Alerts</text>
+<text x="204" y="100" font-size="21" fill="#333" text-anchor="start" font-weight="700">Ask in Arabic or English</text>
+<text x="910" y="48" font-size="17" fill="#333" text-anchor="start" font-weight="700">What to notice</text>
+<circle cx="922" cy="84" r="12" fill="#333"/>
+<text x="922" y="89" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="944" y="89" font-size="14" fill="#333" text-anchor="start">The user asks the way they would</text>
+<text x="944" y="109" font-size="14" fill="#333" text-anchor="start">ask a colleague.</text>
+<circle cx="922" cy="146" r="12" fill="#333"/>
+<text x="922" y="151" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="944" y="151" font-size="14" fill="#333" text-anchor="start">The system repeats its</text>
+<text x="944" y="171" font-size="14" fill="#333" text-anchor="start">understanding. This is the main</text>
+<text x="944" y="191" font-size="14" fill="#333" text-anchor="start">defense against a confident wrong</text>
+<text x="944" y="211" font-size="14" fill="#333" text-anchor="start">answer.</text>
+<circle cx="922" cy="248" r="12" fill="#333"/>
+<text x="922" y="253" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="944" y="253" font-size="14" fill="#333" text-anchor="start">The answer comes first as a</text>
+<text x="944" y="273" font-size="14" fill="#333" text-anchor="start">sentence, then as a chart.</text>
+<circle cx="922" cy="310" r="12" fill="#333"/>
+<text x="922" y="315" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="944" y="315" font-size="14" fill="#333" text-anchor="start">Anyone can check where the number</text>
+<text x="944" y="335" font-size="14" fill="#333" text-anchor="start">came from.</text>
+<circle cx="922" cy="372" r="12" fill="#333"/>
+<text x="922" y="377" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="944" y="377" font-size="14" fill="#333" text-anchor="start">A good answer becomes part of a</text>
+<text x="944" y="397" font-size="14" fill="#333" text-anchor="start">dashboard in one click.</text>
+<rect x="204" y="124" width="640" height="50" rx="24" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="820" y="155" font-size="16" fill="#333" text-anchor="end">أنهي فرع مبيعاته قلت الشهر ده؟</text>
+<circle cx="204" cy="124" r="12" fill="#333"/>
+<text x="204" y="129" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="204" y="194" width="640" height="48" rx="4" fill="#f3f3f3" stroke="#999" stroke-width="1.2"/>
+<text x="222" y="223" font-size="13" fill="#333" text-anchor="start">I understood: revenue by branch, this month compared with last month.  [Edit]</text>
+<circle cx="844" cy="194" r="12" fill="#333"/>
+<text x="844" y="199" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="204" y="262" width="640" height="330" rx="4" fill="#fff" stroke="#999" stroke-width="1.2"/>
+<text x="222" y="294" font-size="16" fill="#333" text-anchor="start" font-weight="700">Branch C is down 18%. The other branches are up or flat.</text>
+<circle cx="844" cy="262" r="12" fill="#333"/>
+<text x="844" y="267" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<line x1="250" y1="540" x2="800" y2="540" stroke="#333" stroke-width="1.2"/>
+<rect x="280" y="420" width="40" height="120" rx="0" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="324" y="400" width="40" height="140" rx="0" fill="#888" stroke="#333" stroke-width="1.2"/>
+<text x="322" y="562" font-size="12" fill="#333" text-anchor="middle">Branch A</text>
+<rect x="410" y="390" width="40" height="150" rx="0" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="454" y="388" width="40" height="152" rx="0" fill="#888" stroke="#333" stroke-width="1.2"/>
+<text x="452" y="562" font-size="12" fill="#333" text-anchor="middle">Branch B</text>
+<rect x="540" y="370" width="40" height="170" rx="0" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="584" y="401" width="40" height="139" rx="0" fill="#888" stroke="#333" stroke-width="1.2"/>
+<text x="582" y="562" font-size="12" fill="#333" text-anchor="middle">Branch C</text>
+<rect x="670" y="450" width="40" height="90" rx="0" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="714" y="432" width="40" height="108" rx="0" fill="#888" stroke="#333" stroke-width="1.2"/>
+<text x="712" y="562" font-size="12" fill="#333" text-anchor="middle">Branch D</text>
+<rect x="640" y="312" width="14" height="14" rx="0" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="660" y="324" font-size="12" fill="#333" text-anchor="start">Last month</text>
+<rect x="740" y="312" width="14" height="14" rx="0" fill="#888" stroke="#333" stroke-width="1.2"/>
+<text x="760" y="324" font-size="12" fill="#333" text-anchor="start">This month</text>
+<rect x="204" y="612" width="210" height="36" rx="4" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<text x="309.0" y="635" font-size="13" fill="#333" text-anchor="middle" font-weight="700">How was this calculated?</text>
+<circle cx="204" cy="612" r="12" fill="#333"/>
+<text x="204" y="617" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<rect x="664" y="612" width="180" height="36" rx="4" fill="#333" stroke="#333" stroke-width="1.2"/>
+<text x="754.0" y="635" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Add to dashboard</text>
+<circle cx="844" cy="612" r="12" fill="#333"/>
+<text x="844" y="617" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+</svg>

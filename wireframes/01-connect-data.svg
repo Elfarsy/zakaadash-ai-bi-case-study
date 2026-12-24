@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="720" rx="0" fill="#fff" stroke="none" stroke-width="1.2"/>
+<rect x="20" y="20" width="860" height="680" rx="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="20" y="20" width="860" height="44" rx="6" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+<text x="40" y="48" font-size="17" fill="#333" text-anchor="start" font-weight="700">AI BI Platform</text>
+<text x="860" y="48" font-size="11" fill="#777" text-anchor="end">LOW-FI WIREFRAME / DUMMY DATA</text>
+<rect x="20" y="64" width="160" height="636" rx="0" fill="#f3f3f3" stroke="#333" stroke-width="1"/>
+<rect x="30" y="84" width="140" height="32" rx="4" fill="#bbb" stroke="#333" stroke-width="1.2"/>
+<text x="44" y="105" font-size="13" fill="#333" text-anchor="start" font-weight="700">Data</text>
+<text x="44" y="149" font-size="13" fill="#333" text-anchor="start">Prepare</text>
+<text x="44" y="193" font-size="13" fill="#333" text-anchor="start">Ask</text>
+<text x="44" y="237" font-size="13" fill="#333" text-anchor="start">Dashboards</text>
+<text x="44" y="281" font-size="13" fill="#333" text-anchor="start">Alerts</text>
+<text x="204" y="100" font-size="21" fill="#333" text-anchor="start" font-weight="700">Connect your data</text>
+<text x="910" y="48" font-size="17" fill="#333" text-anchor="start" font-weight="700">What to notice</text>
+<circle cx="922" cy="84" r="12" fill="#333"/>
+<text x="922" y="89" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="944" y="89" font-size="14" fill="#333" text-anchor="start">Three ways in. A spreadsheet is</text>
+<text x="944" y="109" font-size="14" fill="#333" text-anchor="start">first because it needs no IT</text>
+<text x="944" y="129" font-size="14" fill="#333" text-anchor="start">help.</text>
+<circle cx="922" cy="166" r="12" fill="#333"/>
+<text x="922" y="171" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="944" y="171" font-size="14" fill="#333" text-anchor="start">The system says what it</text>
+<text x="944" y="191" font-size="14" fill="#333" text-anchor="start">understood, so mistakes are</text>
+<text x="944" y="211" font-size="14" fill="#333" text-anchor="start">caught before any chart exists.</text>
+<circle cx="922" cy="248" r="12" fill="#333"/>
+<text x="922" y="253" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="944" y="253" font-size="14" fill="#333" text-anchor="start">Column types are guesses. The</text>
+<text x="944" y="273" font-size="14" fill="#333" text-anchor="start">user can correct them.</text>
+<circle cx="922" cy="310" r="12" fill="#333"/>
+<text x="922" y="315" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="944" y="315" font-size="14" fill="#333" text-anchor="start">One next step.</text>
+<rect x="204" y="124" width="200" height="96" rx="4" fill="#d9d9d9" stroke="#333" stroke-width="1.2"/>
+<text x="304" y="168" font-size="15" fill="#333" text-anchor="middle" font-weight="700">Spreadsheet</text>
+<text x="304" y="192" font-size="12" fill="#777" text-anchor="middle">Excel or CSV</text>
+<rect x="424" y="124" width="200" height="96" rx="4" fill="#fff" stroke="#333" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="524" y="168" font-size="15" fill="#333" text-anchor="middle" font-weight="700">Database</text>
+<text x="524" y="192" font-size="12" fill="#777" text-anchor="middle">Read-only access</text>
+<rect x="644" y="124" width="200" height="96" rx="4" fill="#fff" stroke="#333" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="744" y="168" font-size="15" fill="#333" text-anchor="middle" font-weight="700">Cloud tool</text>
+<text x="744" y="192" font-size="12" fill="#777" text-anchor="middle">Sign in to connect</text>
+<circle cx="204" cy="124" r="12" fill="#333"/>
+<text x="204" y="129" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<rect x="204" y="246" width="640" height="62" rx="4" fill="#f3f3f3" stroke="#999" stroke-width="1.2"/>
+<text x="222" y="272" font-size="14" fill="#333" text-anchor="start" font-weight="700">sales_demo.xlsx</text>
+<text x="222" y="294" font-size="13" fill="#333" text-anchor="start">We found 1,200 rows, 5 columns and 14 empty cells.</text>
+<circle cx="844" cy="246" r="12" fill="#333"/>
+<text x="844" y="251" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="204" y="336" width="640" height="228" rx="4" fill="#fff" stroke="#999" stroke-width="1.2"/>
+<rect x="204" y="336" width="640" height="38" rx="4" fill="#d9d9d9" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="360.0" font-size="13" fill="#333" text-anchor="start" font-weight="700">Column</text>
+<text x="414" y="360.0" font-size="13" fill="#333" text-anchor="start" font-weight="700">We think it is</text>
+<text x="614" y="360.0" font-size="13" fill="#333" text-anchor="start" font-weight="700">Example</text>
+<line x1="204" y1="374" x2="844" y2="374" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="398.0" font-size="13" fill="#333" text-anchor="start">order_date</text>
+<text x="414" y="398.0" font-size="13" fill="#333" text-anchor="start">Date  [change]</text>
+<text x="614" y="398.0" font-size="13" fill="#333" text-anchor="start">2026-01-14</text>
+<line x1="204" y1="412" x2="844" y2="412" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="436.0" font-size="13" fill="#333" text-anchor="start">branch</text>
+<text x="414" y="436.0" font-size="13" fill="#333" text-anchor="start">Category  [change]</text>
+<text x="614" y="436.0" font-size="13" fill="#333" text-anchor="start">Branch A</text>
+<line x1="204" y1="450" x2="844" y2="450" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="474.0" font-size="13" fill="#333" text-anchor="start">product</text>
+<text x="414" y="474.0" font-size="13" fill="#333" text-anchor="start">Category  [change]</text>
+<text x="614" y="474.0" font-size="13" fill="#333" text-anchor="start">Product 3</text>
+<line x1="204" y1="488" x2="844" y2="488" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="512.0" font-size="13" fill="#333" text-anchor="start">quantity</text>
+<text x="414" y="512.0" font-size="13" fill="#333" text-anchor="start">Number  [change]</text>
+<text x="614" y="512.0" font-size="13" fill="#333" text-anchor="start">12</text>
+<line x1="204" y1="526" x2="844" y2="526" stroke="#999" stroke-width="1.2"/>
+<text x="214" y="550.0" font-size="13" fill="#333" text-anchor="start">revenue</text>
+<text x="414" y="550.0" font-size="13" fill="#333" text-anchor="start">Currency  [change]</text>
+<text x="614" y="550.0" font-size="13" fill="#333" text-anchor="start">1,450</text>
+<circle cx="604" cy="336" r="12" fill="#333"/>
+<text x="604" y="341" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<rect x="664" y="610" width="180" height="36" rx="4" fill="#333" stroke="#333" stroke-width="1.2"/>
+<text x="754.0" y="633" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Prepare data</text>
+<circle cx="844" cy="610" r="12" fill="#333"/>
+<text x="844" y="615" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+</svg>
